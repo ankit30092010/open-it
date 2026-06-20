@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+body{
+    background:linear-gradient(135deg,#ff9ec4,#ffd6e7);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+.card{
+    width:90%;
+    max-width:700px;
+    background:#fff;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+    text-align:center;
+}
+h1{
+    color:#ff4081;
+    margin-bottom:20px;
+}
+.message{
+    text-align:left;
+    line-height:1.8;
+    color:#444;
+    font-size:18px;
+    margin-bottom:30px;
+}
+button{
+    width:100%;
+    margin:10px 0;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background:#ff4081;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+button:hover{
+    background:#e91e63;
+}
+.answer{
+    display:none;
+    background:#ffe9f2;
+    padding:15px;
+    border-radius:12px;
+    margin-bottom:15px;
+    color:#444;
+    line-height:1.8;
+}
+footer{
+    margin-top:25px;
+    color:#777;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>🎂 Happy Birthday ❤️</h1>
+
+<div class="message">
+
+<b>Happy Birthday to my favourite person. ❤️</b><br><br>
+
+Waise to humko kisi special day ki zarurat nhi aapko batane ko ki main aapke liye kya sochta hu...
+
+Main to aapko roz hi ek jaisa hi dekhta hu...
+
+Special day samjhne pe to aur kaand hi ho jata. 😛
+
+<br><br>
+
+Jaise aaj samajh hi nhi aa raha kya likhu...🙄
+
+Bas itna pata hai ki aap haste raho, khush raho aur jo bhi chaho woh sab mile. ❤️
+
+<br><br>
+
+Baaki... aaj thodi si meri feelings bhi padh lo.👇
+
+</div>
+
+<button onclick="show('a1')">
+❤️ Click to know my favourite memory with you
+</button>
+
+<div id="a1" class="answer">
+Har woh moment favourite hai jisme tumhare saath hasi ho... ❤️<br><br>
+Lekin pehli baar jab tumne mujhe genuinely smile karaya tha...
+wo moment hamesha mere dil ke bahut kareeb rahega.
+</div>
+
+<button onclick="show('a2')">
+😊 Click to know what I admire most about you
+</button>
+
+<div id="a2" class="answer">
+Tumhara nature...<br>
+Tumhara care...<br>
+Aur sabse zyada tumhara mujhe samajhne ka tareeka. ❤️
+</div>
+
+<button onclick="show('a3')">
+🌎 Click to know why I want you to be always smiling?
+</button>
+
+<div id="a3" class="answer">
+Kyoki jab aap smile karte ho...
+meri bhi automatically smile aa jaati hai. 😊
+
+<br><br>
+
+Pata hi nahi chalta kab chehre par smile aa gayi...
+
+<br><br>
+
+Main itna khudgarz hu na... 😁
+
+Isliye chahta hu ki aap hamesha haste raho,
+taaki aap mujhe bhi aise hi bina wajah smile karwate raho. ❤️
+</div>
+
+<button onclick="show('a4')">
+💖 Click to know your place in my life
+</button>
+
+<div id="a4" class="answer">
+Tum meri favourite notification ho... ❤️<br>
+Meri aadat ho...<br>
+Aur meri har dua ka ek hissa ho.
+</div>
+
+<button onclick="show('a5')">
+🎁 One Last Surprise
+</button>
+
+<div id="a5" class="answer">
+Happy Birthday once again. ❤️
+
+<br><br>
+
+Main bas itna chahta hu ki...
+
+Tumhari smile kabhi kam na ho.
+
+Tumhare sapne poore ho.
+
+Aur hum hamesha aise hi ek dusre ki life ka favourite part bane rahein. ✨
+
+<br><br>
+
+Thank you for existing. ❤️
+</div>
+
+<footer>
+Made with ❤️ just for you.
+</footer>
+
+</div>
+
+<script>
+function show(id){
+    var box=document.getElementById(id);
+
+    if(box.style.display==="block"){
+        box.style.display="none";
+    }else{
+        box.style.display="block";
+    }
+}
+</script>
+
+</body>
+</html>
